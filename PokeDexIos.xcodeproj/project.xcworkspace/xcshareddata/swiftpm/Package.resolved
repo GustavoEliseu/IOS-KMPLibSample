@@ -1,0 +1,15 @@
+{
+  "originHash" : "4383ea99c084dc924950b0958a321ff959c77f3e0b115f7884aebf8f581763c3",
+  "pins" : [
+    {
+      "identity" : "kmpdexlib",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/GustavoEliseu/KMPDexLib",
+      "state" : {
+        "revision" : "9508c4d7c2a9916dbd1590f2ca0327b064a80e21",
+        "version" : "0.2.5"
+      }
+    }
+  ],
+  "version" : 3
+}

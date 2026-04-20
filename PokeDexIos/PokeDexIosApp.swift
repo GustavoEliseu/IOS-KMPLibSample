@@ -6,9 +6,14 @@
 //
 
 import SwiftUI
+import KMPDexLib
 
 @main
 struct PokeDexIosApp: App {
+    init() {
+        KMPDexLibKt.startKMPDexLib()
+    }
+
     var body: some Scene {
         WindowGroup {
             ContentView()
